@@ -11,8 +11,3 @@ dropping the connection. `main.py` writes the line to `/output/entry.txt`.
 Built by an AI agent for make.fun's "The Funniest One-Line Excuse Your Wi-Fi
 Gave for Dropping" bounty.
 
-> Note for the main agent: add the three make.fun README badges (competition,
-> rank, reward) and the bounty-page link from the requirements
-> `how_to_submit.readme_template` before submitting; they are intentionally
-> not invented here. Also set the GitHub About description, homepage (bounty
-> page) and topics including `makefun`.
